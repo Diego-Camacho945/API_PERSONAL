@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>DINOAPI</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>DINOAPI</h1>
+
+    <div class="search-box">
+        <input 
+            type="text" 
+            id="searchInput"
+            placeholder="Buscar por nombre, dieta o período..."
+        >
+        <button onclick="buscar()">Buscar</button>
+        <button class="clear" onclick="limpiar()">Limpiar</button>
+    </div>
+
+    <p class="results-count" id="contador"></p>
+
+    <div id="resultados"></div>
+
+    <script src="js.js"></script>
+</body>
+</html>
